@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Entre Páginas e Nevadas — Vozes da Literatura Russa</title>
+<meta name="description" content="Um livro digital interativo sobre Dmitry Venevitinov e Nikolai Chernyshevsky, duas vozes da literatura russa.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="snowfall" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 10c6-3 12-3 18 0v28c-6-3-12-3-18 0V10Z" fill="#B7A3D6"/>
+        <path d="M42 10c-6-3-12-3-18 0v28c6-3 12-3 18 0V10Z" fill="#F2D9E4"/>
+        <path d="M24 10v28" stroke="#6E5C93" stroke-width="1.2"/>
+      </svg>
+      <span>Entre Páginas e Nevadas<small>Vozes da Literatura Russa</small></span>
+    </a>
+    <nav>
+      <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="venevitinov.html">Dmitry Venevitinov</a></li>
+        <li><a href="chernyshevsky.html">Nikolai Chernyshevsky</a></li>
+        <li><a href="tradutoras.html">Tradutoras</a></li>
+        <li><a href="sobre.html">Sobre Nós</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============ HERO / CAPA ============ -->
+  <section class="hero container">
+    <span class="eyebrow">✦ um livro digital para folhear ✦</span>
+    <h1 class="hero-title">Entre Páginas e Nevadas</h1>
+    <p class="hero-sub">Vozes da Literatura Russa</p>
+    <div class="hero-divider"></div>
+    <p class="hero-intro">
+      Bem-vindo a uma viagem pelas páginas da literatura russa. Conheça dois
+      escritores de diferentes momentos do século XIX, suas ideias, suas
+      histórias e algumas de suas obras mais marcantes.
+    </p>
+  </section>
+
+  <!-- ============ LIVRO INTERATIVO ============ -->
+  <section class="book-stage">
+    <div class="book">
+      <div class="book-base">
+        <div class="book-half left">
+          <span class="page-label">Página 1</span>
+          <h3>Dmitry Venevitinov</h3>
+          <p>
+            Poeta e filósofo romântico, morto aos 21 anos, que ajudou a
+            trazer a filosofia alemã e o culto a Goethe para a poesia russa.
+            Fundador do círculo dos "amantes da sabedoria".
+          </p>
+          <a class="open-btn" href="venevitinov.html">Conhecer o autor</a>
+        </div>
+
+        <div class="book-half right">
+          <span class="page-label">Página 2</span>
+          <h3>Nikolai Chernyshevsky</h3>
+          <p>
+            Crítico, jornalista e romancista, autor de "O Que Fazer?",
+            escrito na prisão e transformado em um dos livros mais
+            influentes do pensamento social russo.
+          </p>
+          <a class="open-btn" href="chernyshevsky.html">Conhecer o autor</a>
+        </div>
+
+        <div class="book-spine" aria-hidden="true"></div>
+      </div>
+
+      <!-- página que vira, cobrindo o lado direito -->
+      <div class="leaf" data-leaf>
+        <div class="leaf-face front" data-open-leaf role="button" tabindex="0" aria-label="Virar a página para conhecer Nikolai Chernyshevsky">
+          <span class="page-label">Toque para virar a página</span>
+          <h3>O Que Fazer?</h3>
+          <p>
+            Sob esta página está a segunda voz do nosso livro: um escritor
+            que passou da poesia romântica ao pensamento revolucionário.
+          </p>
+          <span class="open-btn" style="text-align:center;">✦ Virar página ✦</span>
+        </div>
+        <div class="leaf-face back" data-close-leaf role="button" tabindex="0" aria-label="Fechar a página">
+          <span class="page-label">Verso da página</span>
+          <h3>Continue a leitura</h3>
+          <p>
+            Explore as abas do menu para ler as biografias completas, as
+            obras e conhecer as tradutoras que levaram essas vozes a outros
+            idiomas.
+          </p>
+          <span class="open-btn" style="text-align:center;">✦ Fechar página ✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <p class="book-hint">clique em uma página do livro para folheá-la — funciona também no celular</p>
+
+  <!-- ============ NAVEGAÇÃO RÁPIDA ============ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-title">
+        <span class="eyebrow">continue a viagem</span>
+        <h2>Escolha um caminho pelas páginas</h2>
+      </div>
+      <div class="works-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px,1fr));">
+        <a class="lib-card" href="venevitinov.html">
+          <h3>Dmitry Venevitinov</h3>
+          <span class="nation">poesia &amp; filosofia</span>
+          <p class="bio">Biografia, contexto histórico e duas obras do jovem poeta romântico.</p>
+        </a>
+        <a class="lib-card" href="chernyshevsky.html">
+          <h3>Nikolai Chernyshevsky</h3>
+          <span class="nation">romance &amp; pensamento social</span>
+          <p class="bio">Vida, ideias e as obras que moldaram gerações de leitores russos.</p>
+        </a>
+        <a class="lib-card" href="tradutoras.html">
+          <h3>Tradutoras</h3>
+          <span class="nation">vozes que atravessaram fronteiras</span>
+          <p class="bio">Mulheres que levaram a literatura russa a outros idiomas.</p>
+        </a>
+        <a class="lib-card" href="sobre.html">
+          <h3>Sobre Nós</h3>
+          <span class="nation">o projeto</span>
+          <p class="bio">Quem construiu este livro digital e por quê.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-title">Entre Páginas e Nevadas</p>
+        <p class="foot-tag">Vozes da Literatura Russa</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="venevitinov.html">Dmitry Venevitinov</a></li>
+          <li><a href="chernyshevsky.html">Nikolai Chernyshevsky</a></li>
+          <li><a href="tradutoras.html">Tradutoras</a></li>
+          <li><a href="sobre.html">Sobre Nós</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-bottom">Projeto desenvolvido por Ana Júlya, Ágatha e Kaique — Entre Páginas e Nevadas</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
